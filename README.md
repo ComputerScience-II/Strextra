@@ -1,6 +1,6 @@
 # strextra – A Custom C++ String Search Library
 
-A small C++ library that recreates string searching from scratch, with tests for tricky edge cases.
+A small C++ library that recreates string searching from scratch
 
 ## Overview
 Strextra provides a custom find() function that searches a string for either a single character or a whole substring. It returns the position of the first match, or -1 if there isn't one.
@@ -10,7 +10,7 @@ Strextra provides a custom find() function that searches a string for either a s
 *Running the program: each search and the position it returns.*
 
 ## How It Works
-The library uses **function overloading**: two functions share the name find(), and C++ picks the right one based on whether you pass a char or a string. 
+The library uses function overloading: two functions share the name find(), and C++ picks the right one based on whether you pass a char or a string. 
 The character version loops through the string and returns the first matching index. The substring version checks every possible starting position and compares a slice of the string using substr().
 
 <img width="523" height="211" alt="Screenshot 2026-11-29 221605" src="https://github.com/user-attachments/assets/bfa3cc24-1219-485b-add9-eb27458e46a8" />
